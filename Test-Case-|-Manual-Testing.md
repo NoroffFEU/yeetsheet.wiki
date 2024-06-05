@@ -15,14 +15,19 @@
   </tr>
   <tr>
     <td>03.06.24</td>
-    <td>Malkenes</td>
+    <td><a href="https://github.com/Malkenes">Malkenes</a></td>
     <td>Chrome</td>
     <td>Iphone 11</td>
     <td>2</td>
     <td>4</td>
     <td>5</td>
     <td>11</td>
-    <td>[#39](https://github.com/NoroffFEU/yeetsheet/issues/39)<br>[#40](https://github.com/NoroffFEU/yeetsheet/issues/40)<br>[#41](https://github.com/NoroffFEU/yeetsheet/issues/41)<br>[#42](https://github.com/NoroffFEU/yeetsheet/issues/42)</td>
+    <td>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/39">#39</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/40">#40</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/41">#41</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/42">#42</a>
+    </td>
   </tr>
 </table>
 
