@@ -29,6 +29,23 @@
        <a href="https://github.com/NoroffFEU/yeetsheet/issues/42">#42</a>
     </td>
   </tr>
+ <tr>
+    <td>06.06.24</td>
+    <td><a href="https://github.com/Malkenes">Malkenes</a></td>
+    <td>Chrome</td>
+    <td>Iphone 11</td>
+    <td>2</td>
+    <td>6</td>
+    <td>11</td>
+    <td>19</td>
+    <td>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/61">#61</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/62">#62</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/63">#63</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/64">#64</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/65">#65</a>
+    </td>
+  </tr>
 </table>
 
 ## Test case
