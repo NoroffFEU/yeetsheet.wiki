@@ -33,7 +33,7 @@
     <td>05.06.24</td>
     <td><a href="https://github.com/LillKonst">Konst</a></td>
     <td>Chrome</td>
-    <td></td>
+    <td>Samsung Galaxy S21</td>
     <td>2</td>
     <td>4</td>
     <td>3</td>
