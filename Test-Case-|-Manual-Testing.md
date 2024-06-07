@@ -12,6 +12,22 @@
     <th>Skipped</th>
     <th>Total</th>
     <th>Issues</th>
+  </tr>  
+  <tr>
+    <td>05.06.24</td>
+    <td><a href="https://github.com/LillKonst">Konst</a></td>
+    <td>Chrome</td>
+    <td></td>
+    <td>2</td>
+    <td>4</td>
+    <td>3</td>
+    <td>9</td>
+    <td>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/39">#39</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/40">#40</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/41">#41</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/42">#42</a>
+    </td>
   </tr>
   <tr>
     <td>03.06.24</td>
