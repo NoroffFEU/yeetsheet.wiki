@@ -60,6 +60,20 @@
        <a href="https://github.com/NoroffFEU/yeetsheet/issues/65">#65</a>
     </td>
   </tr>
+ <tr>
+    <td>07.06.24</td>
+    <td><a href="https://github.com/LillKonst">Konst</a></td>
+    <td>Chrome</td>
+    <td>Samsung Galaxy S21</td>
+    <td>2</td>
+    <td>6</td>
+    <td>11</td>
+    <td>19</td>
+    <td>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/52">#52</a><br>
+       <a href="https://github.com/NoroffFEU/yeetsheet/issues/54">#54</a>
+    </td>
+  </tr>
 </table>
 
 ## Test case
