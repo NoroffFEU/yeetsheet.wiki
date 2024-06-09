@@ -70,8 +70,6 @@
     <td>11</td>
     <td>19</td>
     <td>
-       <a href="https://github.com/NoroffFEU/yeetsheet/issues/52">#52</a><br>
-       <a href="https://github.com/NoroffFEU/yeetsheet/issues/54">#54</a>
     </td>
   </tr>
 </table>
