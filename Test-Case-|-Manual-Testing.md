@@ -36,8 +36,8 @@
     <td>Samsung Galaxy S21</td>
     <td>2</td>
     <td>4</td>
-    <td>3</td>
-    <td>9</td>
+    <td>5</td>
+    <td>11</td>
     <td>
        <a href="https://github.com/NoroffFEU/yeetsheet/issues/52">#52</a><br>
        <a href="https://github.com/NoroffFEU/yeetsheet/issues/54">#54</a>
@@ -65,9 +65,9 @@
     <td><a href="https://github.com/LillKonst">Konst</a></td>
     <td>Chrome</td>
     <td>Samsung Galaxy S21</td>
-    <td>2</td>
+    <td>3</td>
     <td>6</td>
-    <td>11</td>
+    <td>10</td>
     <td>19</td>
     <td>
        <a href="https://github.com/NoroffFEU/yeetsheet/issues/52">#52</a><br>
